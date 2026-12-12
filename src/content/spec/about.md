@@ -6,7 +6,7 @@
 
 ## 关于本站
 
-# 这个站点用 **Astro** 搭建，托管在 Cloudflare Pages，域名 **jasenon.top**。界面基于 **Material 3 Expressive** 设计规范，做了不少自己的改动：全屏壁纸、自己的头像和 Logo、动态主题色。
+# 这个站点用 **Astro** 搭建，托管在 GitHub Pages，域名 **jasenon.top**。界面基于 **Material 3 Expressive** 设计规范，做了不少自己的改动：全屏壁纸、自己的头像和 Logo、动态主题色。
 
 ## 这里会有什么
 

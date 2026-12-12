@@ -10,7 +10,7 @@ import { withUserConfig } from "../utils/config-overlay.ts";
  * 类型见 src/types/config.ts。
  */
 export const siteConfig: SiteConfig = withUserConfig("site", {
-	site: "https://jasenon.top/",
+	site: "https://blog.jasenon.top/",
 	base: "/",
 	title: "孑深の站",
 	subtitle: "Jasenon 的个人空间",
