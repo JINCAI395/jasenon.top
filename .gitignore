@@ -84,3 +84,9 @@ artifacts/shirone-ai-*
 # env
 .env
 .env.production
+
+# 上游 Shirone 主题自带的高负载 CI 工作流（Playwright 全量浏览器回归，
+# 单次运行 30~45 分钟）。本站点只做静态站部署，不需要这套回归，
+# 提交进来会让每次 push 的 CI 排队拖慢发布节奏，故不纳入版本管理。
+.github/workflows/ci.yml
+.github/workflows/content-validate.yml
